@@ -1,0 +1,14 @@
+# Build artifacts
+SRC/obj/
+SRC/WOLFSSL.LIB
+SRC/NOSGEM.EXE
+SRC/TLSTEST.EXE
+SRC/*.err
+SRC/build.log
+
+# WolfSSL vendor tree (123MB -- too large for repo)
+# Obtain from https://github.com/wolfSSL/wolfssl
+SRC/lib/wolfssl/
+
+# DOS transfer staging
+*.bak
